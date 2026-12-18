@@ -1,1 +1,22 @@
-a
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+ <channel>
+
+ <title>Vengadores: Doomsday</title>
+ <link>---</link>
+ <description>---</description>
+
+ <language>---</language>
+ <lastBuildDate>---</lastBuildDate>
+ <atom:link href="---" rel="self" type="application/rss+xml"/>
+
+ <item>
+ <title>Vengadores: Doomsday</title>
+ <link>https://www.imdb.com/es-es/title/tt21357150/?ref_=nv_srb_trend_title_0</link>
+ <pubDate>---</pubDate>
+ <description>Héroes legendarios de tres universos diferentes se ven arrastrados a un enfrentamiento inevitable y deben hacer frente a una amenaza existencial sin precedentes que pondrá a prueba todo lo que conocen.</description>
+ <enclosure url="---" length="---" type="---"/>
+ </item>
+ 
+ </channel>
+</rss>
